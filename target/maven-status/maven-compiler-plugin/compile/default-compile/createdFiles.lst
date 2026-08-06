@@ -1,0 +1,5 @@
+com\softnexis\dao\ContactDAOImpl.class
+com\softnexis\util\DBUtil.class
+com\softnexis\model\Contact.class
+com\softnexis\dao\ContactDAO.class
+com\softnexis\servlet\ContactServlet.class
